@@ -8,71 +8,112 @@
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;color:#fff;text-align:center;background:linear-gradient(135deg,#000,#1a0033,#003322,#330000,#000);background-size:400% 400%;animation:bg 12s ease infinite}
 @keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.92);border-bottom:2px solid #d4af37;padding:12px 5px}
-nav a{color:#000;background:linear-gradient(90deg,#d4af37,#ff8c00);text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:25px;margin:3px;display:inline-block}
+nav{padding:15px 5px}
+nav a{color:#000;background:linear-gradient(90deg,#d4af37,#ff8c00);text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:25px;margin:4px;display:inline-block;font-size:17px}
 .logoimg{width:180px;height:180px;object-fit:cover;border-radius:50%;border:3px solid #d4af37;margin:25px auto 5px;display:block;box-shadow:0 0 40px #d4af37}
 h1{color:#d4af37;font-size:40px;margin:10px;text-shadow:0 0 18px #d4af37}
-h2{color:#d4af37}
-p{color:#eee}
-.row{display:flex;gap:10px;justify-content:center;flex-wrap:nowrap;overflow-x:auto;padding:15px 10px;max-width:1100px;margin:auto}
-.card{min-width:150px;max-width:190px;flex:1;background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:12px;padding:8px}
-.card img{width:100%;height:150px;object-fit:cover;border-radius:9px}
+h2{color:#d4af37}p{color:#eee}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:25px;max-width:1050px;margin:10px auto;padding:15px}
+.heroText{flex:1;min-width:260px}
+.heroText h2{font-size:32px;margin:5px}
+.slideBox{flex:1;min-width:280px;max-width:480px;background:rgba(0,0,0,.75);border:2px solid #d4af37;border-radius:16px;padding:10px;box-shadow:0 0 30px rgba(212,175,55,.6)}
+.slideBox img{width:100%;height:340px;object-fit:cover;border-radius:12px;transition:opacity .6s}
+#slideName{color:#ffd700;font-weight:bold;font-size:19px;margin:10px 2px 4px}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:15px 10px;max-width:1100px;margin:auto}
+.card{width:180px;background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:12px;padding:8px}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:9px}
 .card p{font-size:14px;margin:8px 2px}
 .box{background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:14px;margin:15px auto;padding:20px;max-width:700px}
 .price{color:#ffd700;font-size:24px;font-weight:bold}
 .btn{display:block;max-width:420px;margin:12px auto;padding:15px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px}
 .whatsapp{background:#25D366;color:#000}.call{background:#0ea5e9;color:#fff}.email{background:#fff;color:#000}
-.daraz{background:linear-gradient(90deg,#d4af37,#ff8c00,#d4af37);color:#000}
+.【entity-daraz¦canonical_name=Daraz】{background:linear-gradient(90deg,#d4af37,#ff8c00,#d4af37);color:#000}
 .addr{color:#7dd3fc;word-break:break-all}
-section{padding-top:70px;margin-top:-50px}
 </style>
 </head>
 <body id="home">
-<nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#order">Order</a>
-<a href="#contact">Contact</a>
-</nav>
-
 <img class="logoimg" src="LOGO.jpg" alt="ASH.COLLECTION72 Logo">
 <h1>ASH.COLLECTION72</h1>
 <p>International &amp; Local Online Shopping</p>
+<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
+
+<div class="hero">
+<div class="heroText">
+<h2>Har Cheez, Aik Hi Jagah</h2>
+<p>Multani Sohan Halwa, Khalis Desi Ghee, Perfumes, Candles, Velvet, Pashmina aur Woolen Shawls</p>
+<a class="btn whatsapp" href="https://wa.me/923006335130?text=Assalamualaikum,%20mujhe%20ASH.COLLECTION72%20se%20order%20karna%20hai">WhatsApp Par Order Karain</a>
+<a class="btn 【entity-daraz¦canonical_name=Daraz】" href="https://www.daraz.pk/shop/edh29knp">【entity-Daraz¦canonical_name=Daraz】 Par Order Karain</a>
+</div>
+<div class="slideBox">
+<img id="slideImg" src="6IN1%20(2).jpg">
+<p id="slideName">Multani Sohan Halwa 2KG</p>
+</div>
+</div>
 
 <section id="products">
 <h2>Our Products</h2>
 <div class="row">
+<div class="card"><img src="6IN1%20(2).jpg"><p>Multani Sohan Halwa 2KG<br>Khalis Desi Ghee - Fresh</p><p class="price">Rs. 4,700</p></div>
+<div class="card"><img src="desi%20ghee3.jpg"><p>Desi Ghee</p></div>
+<div class="card"><img src="golden%20dusk%202.jpg"><p>Golden Dusk Perfume</p></div>
+<div class="card"><img src="candel%20pic%204.jpg"><p>Candle</p></div>
+<div class="card"><img src="christmas%201.jpg"><p>Christmas Candle</p></div>
+<div class="card"><img src="christmas3.jpg"><p>Christmas Candle 3</p></div>
 <div class="card"><img src="BROWN2.jpg"><p>Brown Shawl</p></div>
-<div class="card"><img src="DHANAK%20DUPATA%20BROWN%2BBLUE3.png"><p>Dhanak Dupata</p></div>
-<div class="card"><img src="FOOT%20BALL%20BLUE.png"><p>Football Blue</p></div>
-<div class="card"><img src="PASHMINA%20SKIN.png"><p>Pashmina Skin</p></div>
+<div class="card"><img src="VELVET%20BLUE.jpg"><p>Velvet Blue Shawl</p></div>
+<div class="card"><img src="VLVIT%20BROWN.jpg"><p>Velvet Brown Shawl</p></div>
+<div class="card"><img src="VELVIT%20BRODER%20STOE%20BLACK1.png"><p>Velvet Border Stole Black</p></div>
+<div class="card"><img src="PASHIMNA%20SKIN.png"><p>Pashmina Skin Shawl</p></div>
+<div class="card"><img src="ZARI%20TILLA%20BLACK.png"><p>Zari Tilla Black Shawl</p></div>
+<div class="card"><img src="ZARI%20TILLA%20BLUE.png"><p>Zari Tilla Blue Shawl</p></div>
+<div class="card"><img src="ZARI%20TILLA%20RED.png"><p>Zari Tilla Red Shawl</p></div>
+<div class="card"><img src="WOOLEN%20GREEN.jpg"><p>Woolen Green Shawl</p></div>
+<div class="card"><img src="WINTER%20BROWN.jpg"><p>Winter Brown Shawl</p></div>
+<div class="card"><img src="HALF%20WITHE%20WINTER.jpg"><p>Half White Winter Shawl</p></div>
 <div class="card"><img src="LELIN%20RED%20EMBRODIED.png"><p>Linen Red Embroidered</p></div>
+<div class="card"><img src="LILEN%20EMBRODIED%203.png"><p>Linen Embroidered 3</p></div>
+<div class="card"><img src="FOOT%20BALL%20BLUE.png"><p>Football Blue</p></div>
+<div class="card"><img src="FOOTBALL%20SKY%20BLUE.png"><p>Football Sky Blue</p></div>
 </div>
-
-<div class="box">
-<h2>Multani Sohan Halwa 2KG</h2>
-<p>Khalis Desi Ghee - Fresh<br>Kaju + Badam + Akhrot + Pista + Sohan Halwa + Injeer</p>
-<p class="price">Rs. 4,700</p>
-</div>
-<div class="box"><h2>Desi Ghee</h2><p>Khalis Desi Ghee - Fresh</p></div>
-<div class="box"><h2>Perfumes &amp; Shawls</h2><p>Golden Dusk, Sabaya, Oud 72<br>Velvet, Pashmina &amp; Woolen Shawls</p></div>
 </section>
 
-<section id="order">
-<div class="box">
-<h2>Order Karain</h2>
+<section id="order"><div class="box"><h2>Order Karain</h2>
 <a class="btn whatsapp" href="https://wa.me/923006335130?text=Assalamualaikum,%20mujhe%20ASH.COLLECTION72%20se%20order%20karna%20hai">WhatsApp Par Order Karain</a>
-<a class="btn daraz" href="https://www.daraz.pk/shop/edh29knp">Daraz Par Order Karain</a>
-<p class="addr">www.daraz.pk/shop/edh29knp</p>
-</div>
-</section>
+<a class="btn 【entity-daraz¦canonical_name=Daraz】" href="https://www.daraz.pk/shop/edh29knp">【entity-Daraz¦canonical_name=Daraz】 Par Order Karain</a>
+<p class="addr">www.【entity-daraz¦canonical_name=Daraz】.pk/shop/edh29knp</p></div></section>
 
-<section id="contact">
-<div class="box">
-<h2>Contact / Rabta Karain</h2>
+<section id="contact"><div class="box"><h2>Contact / Rabta Karain</h2>
 <a class="btn call" href="tel:+923006335130">Call Karain: 0300-6335130</a>
 <a class="btn email" href="mailto:ash.collection72@gmail.com">Email: ash.collection72@gmail.com</a>
-</div>
-</section>
+</div></section>
+
+<script>
+var pics=[
+["6IN1%20(2).jpg","Multani Sohan Halwa 2KG"],
+["desi%20ghee3.jpg","Desi Ghee"],
+["golden%20dusk%202.jpg","Golden Dusk Perfume"],
+["candel%20pic%204.jpg","Candle"],
+["christmas%201.jpg","Christmas Candle"],
+["BROWN2.jpg","Brown Shawl"],
+["VELVET%20BLUE.jpg","Velvet Blue Shawl"],
+["PASHIMNA%20SKIN.png","Pashmina Skin Shawl"],
+["ZARI%20TILLA%20BLACK.png","Zari Tilla Black Shawl"],
+["ZARI%20TILLA%20RED.png","Zari Tilla Red Shawl"],
+["WOOLEN%20GREEN.jpg","Woolen Green Shawl"],
+["LELIN%20RED%20EMBRODIED.png","Linen Red Embroidered"],
+["FOOT%20BALL%20BLUE.png","Football Blue"]
+];
+var i=0;
+setInterval(function(){
+i=(i+1)%pics.length;
+var img=document.getElementById("slideImg");
+img.style.opacity=0;
+setTimeout(function(){
+img.src=pics[i][0];
+document.getElementById("slideName").innerText=pics[i][1];
+img.style.opacity=1;
+},400);
+},3000);
+</script>
 </body>
 </html>

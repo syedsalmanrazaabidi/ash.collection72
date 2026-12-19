@@ -5,53 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ASH.COLLECTION72</title>
 <style>
+html{scroll-behavior:smooth}
 body{margin:0;font-family:Arial,sans-serif;color:#fff;text-align:center;background:linear-gradient(135deg,#000,#1a0033,#003322,#330000,#000);background-size:400% 400%;animation:bg 12s ease infinite}
 @keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-.logoimg{width:220px;height:220px;object-fit:cover;border-radius:50%;border:3px solid #d4af37;margin:30px auto 5px;display:block;box-shadow:0 0 40px #d4af37}
-h1{color:#d4af37;font-size:42px;margin:10px;text-shadow:0 0 18px #d4af37}
+nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.92);border-bottom:2px solid #d4af37;padding:12px 5px}
+nav a{color:#000;background:linear-gradient(90deg,#d4af37,#ff8c00);text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:25px;margin:3px;display:inline-block}
+.logoimg{width:180px;height:180px;object-fit:cover;border-radius:50%;border:3px solid #d4af37;margin:25px auto 5px;display:block;box-shadow:0 0 40px #d4af37}
+h1{color:#d4af37;font-size:40px;margin:10px;text-shadow:0 0 18px #d4af37}
+h2{color:#d4af37}
 p{color:#eee}
-.box{background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:14px;margin:15px auto;padding:20px;max-width:650px;box-shadow:0 0 18px rgba(212,175,55,.45)}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:nowrap;overflow-x:auto;padding:15px 10px;max-width:1100px;margin:auto}
+.card{min-width:150px;max-width:190px;flex:1;background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:12px;padding:8px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:9px}
+.card p{font-size:14px;margin:8px 2px}
+.box{background:rgba(0,0,0,.75);border:1px solid #d4af37;border-radius:14px;margin:15px auto;padding:20px;max-width:700px}
 .price{color:#ffd700;font-size:24px;font-weight:bold}
 .btn{display:block;max-width:420px;margin:12px auto;padding:15px 20px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px}
-.whatsapp{background:#25D366;color:#000}
-.call{background:#0ea5e9;color:#fff}
-.email{background:#fff;color:#000}
+.whatsapp{background:#25D366;color:#000}.call{background:#0ea5e9;color:#fff}.email{background:#fff;color:#000}
 .daraz{background:linear-gradient(90deg,#d4af37,#ff8c00,#d4af37);color:#000}
 .addr{color:#7dd3fc;word-break:break-all}
+section{padding-top:70px;margin-top:-50px}
 </style>
 </head>
-<body>
+<body id="home">
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#order">Order</a>
+<a href="#contact">Contact</a>
+</nav>
+
 <img class="logoimg" src="LOGO.jpg" alt="ASH.COLLECTION72 Logo">
 <h1>ASH.COLLECTION72</h1>
 <p>International &amp; Local Online Shopping</p>
+
+<section id="products">
+<h2>Our Products</h2>
+<div class="row">
+<div class="card"><img src="BROWN2.jpg"><p>Brown Shawl</p></div>
+<div class="card"><img src="DHANAK%20DUPATA%20BROWN%2BBLUE3.png"><p>Dhanak Dupata</p></div>
+<div class="card"><img src="FOOT%20BALL%20BLUE.png"><p>Football Blue</p></div>
+<div class="card"><img src="PASHMINA%20SKIN.png"><p>Pashmina Skin</p></div>
+<div class="card"><img src="LELIN%20RED%20EMBRODIED.png"><p>Linen Red Embroidered</p></div>
+</div>
 
 <div class="box">
 <h2>Multani Sohan Halwa 2KG</h2>
 <p>Khalis Desi Ghee - Fresh<br>Kaju + Badam + Akhrot + Pista + Sohan Halwa + Injeer</p>
 <p class="price">Rs. 4,700</p>
 </div>
+<div class="box"><h2>Desi Ghee</h2><p>Khalis Desi Ghee - Fresh</p></div>
+<div class="box"><h2>Perfumes &amp; Shawls</h2><p>Golden Dusk, Sabaya, Oud 72<br>Velvet, Pashmina &amp; Woolen Shawls</p></div>
+</section>
 
+<section id="order">
 <div class="box">
-<h2>Desi Ghee</h2>
-<p>Khalis Desi Ghee - Fresh</p>
+<h2>Order Karain</h2>
+<a class="btn whatsapp" href="https://wa.me/923006335130?text=Assalamualaikum,%20mujhe%20ASH.COLLECTION72%20se%20order%20karna%20hai">WhatsApp Par Order Karain</a>
+<a class="btn daraz" href="https://www.daraz.pk/shop/edh29knp">Daraz Par Order Karain</a>
+<p class="addr">www.daraz.pk/shop/edh29knp</p>
 </div>
+</section>
 
-<div class="box">
-<h2>Perfumes &amp; Shawls</h2>
-<p>Golden Dusk, Sabaya, Oud 72<br>Velvet, Pashmina &amp; Woolen Shawls</p>
-</div>
-
+<section id="contact">
 <div class="box">
 <h2>Contact / Rabta Karain</h2>
-<a class="btn whatsapp" href="https://wa.me/923006335130?text=Assalamualaikum,%20mujhe%20ASH.COLLECTION72%20se%20order%20karna%20hai">WhatsApp Par Order Karain</a>
 <a class="btn call" href="tel:+923006335130">Call Karain: 0300-6335130</a>
 <a class="btn email" href="mailto:ash.collection72@gmail.com">Email: ash.collection72@gmail.com</a>
 </div>
-
-<div class="box">
-<h2>Daraz Shop Address</h2>
-<p class="addr">www.daraz.pk/shop/edh29knp</p>
-<a class="btn daraz" href="https://www.daraz.pk/shop/edh29knp">Daraz Par Order Karain</a>
-</div>
+</section>
 </body>
 </html>
